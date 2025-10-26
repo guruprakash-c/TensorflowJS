@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tensorflow JS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body class="container pico-background-azure-500">
+    <header class="pico-background-azure-50">
+        <ul>
+            <li><strong>Image Classification v1.0</strong></li>
+        </ul>
+        <fieldset role="group">
+            <input type="file" id="imageBrwsr"/>
+            <button id="pdctBtn">Predict</button>
+        </fieldset>
+    </header>
+    <main class="pico-background-azure-50">
+        <progress max="100" min="0" value="10"></progress>
+        <fiedlset style="padding: 2em;">
+            <legend>Preview:</legend>
+            <img id="upldImg" src="" width="200">
+        </fiedlset>
+        <fieldset>
+            <legend>
+                <h1>Prediction Result</h1>
+            </legend>
+            <div>
+                <ol id="predictionList"></ol>
+            </div>
+            <h2>Dog:</h2>
+            <h2>Cat:</h2>
+        </fieldset>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="imagenet_classes.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

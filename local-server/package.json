@@ -1,0 +1,8 @@
+{
+    "name": "tensorflowjsapp",
+    "version": "1.0.0",
+    "author": "GuruPrakash",
+    "dependencies": {
+        "express":"latest"
+    }
+}
